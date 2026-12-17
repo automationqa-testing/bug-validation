@@ -4,11 +4,14 @@
   "description": "Repro/validation repo for Testable platform bugs",
   "private": true,
   "main": "src/index.ts",
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "scripts": {
     "build": "tsc --noEmit"
   },
   "devDependencies": {
-    "typescript": "^5.6.0"
+    "typescript": "5.9.3"
   },
   "dependencies": {
     "axios": "^1.22.0",
